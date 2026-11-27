@@ -15,7 +15,9 @@ Financial Mathematics student at **Charles University (Faculty of Mathematics an
 ## 🛠️ Tech stack
 
 **Languages:** Python · R · C++ · SQL · Wolfram Language
+
 **Data & AI:** Databricks · Snowflake · Google Cloud Platform · LangGraph · LangChain
+
 **Focus areas:** Statistical Modelling · Probability · Machine Learning · Optimization · Quantitative Analysis
 
 ## 📫 Contact
